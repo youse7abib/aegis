@@ -38,6 +38,16 @@ Three one-line edits, so the rest of the files stay as they were upstream:
 
 Everything else is unchanged from upstream. `src/detector.py`, `src/pose_analyzer.py`, `src/tracker.py`, `src/__init__.py`, `requirements.txt`, `.gitignore`, the two YOLOv8 weights and the sample videos are byte for byte the same.
 
+## Design documents
+
+This started as a school submission, so the written work sits next to the code in [docs/design](docs/design):
+
+- [Project report](docs/design/aegis-report.pdf) - the full write-up: the problem, materials and methods, the test plan, results and analysis.
+- [Portfolio](docs/design/aegis-portfolio.pdf) - the long-form portfolio, from the Egypt Grand Challenges framing through to building and testing the prototype.
+- [Project poster](docs/design/aegis-poster.pdf) - the large-format poster used for the presentation.
+
+The report, portfolio and poster are team work: Ahmed Anwar, Omar Mahmoud and me. The code in this repository is mine, apart from the upstream base credited above.
+
 ## Run it
 
 ```bash
